@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Chrome Extension Options</title>
+    <style>
+        body { font-family: sans-serif; padding: 10px; }
+        div { margin-bottom: 10px; }
+        label { display: inline-block; width: 100px; }
+        input { width: 300px; }
+        button { padding: 5px 10px; }
+        #status { margin-top: 10px; font-style: italic; }
+    </style>
+</head>
+<body>
+    <h1>API Key Settings</h1>
+    <div>
+        <label for="apiKey">Gemini API Key:</label>
+        <input type="password" id="apiKey">
+    </div>
+    <div>
+        <button id="save">Save</button>
+    </div>
+    <div id="status"></div>
+    <script src="options.js"></script>
+</body>
+</html>
